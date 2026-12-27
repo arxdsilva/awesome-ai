@@ -1,7 +1,7 @@
 name: LibreChat
 category: assistants
-url: "https://github.com/danny-avila/LibreChat"
-repo: "https://github.com/danny-avila/LibreChat"
+url: "https://github.com/LibreChat-AI/LibreChat"
+repo: "https://github.com/LibreChat-AI/LibreChat"
 summary: A self-hosted chat app for several model providers, with agents, shared projects and artifacts.
 audience: [developer, business]
 license: MIT

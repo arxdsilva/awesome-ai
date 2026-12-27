@@ -15,7 +15,7 @@ licensed ([LICENSE](LICENSE)); the entries and generated files are CC0-1.0
 ## Contents
 
 - [Projects](#projects)
-  - [Models and model providers](#models-and-model-providers) (5)
+  - [Models and model providers](#models-and-model-providers) (4)
   - [Assistants and chat apps](#assistants-and-chat-apps) (5)
   - [Coding agents and dev tools](#coding-agents-and-dev-tools) (9)
   - [Agent frameworks and automation](#agent-frameworks-and-automation) (7)
@@ -42,7 +42,7 @@ licensed ([LICENSE](LICENSE)); the entries and generated files are CC0-1.0
 | License | Projects | Skills |
 | --- | --- | --- |
 | MIT | 24 | 19 |
-| Apache-2.0 | 25 | 15 |
+| Apache-2.0 | 24 | 15 |
 | Closed source | 10 | 0 |
 | CC-BY-SA-4.0 | 0 | 2 |
 | Custom license | 2 | 0 |
@@ -63,8 +63,6 @@ licensed ([LICENSE](LICENSE)); the entries and generated files are CC0-1.0
   <br>Status: listed · License: Apache-2.0 · Pricing: Free · For: Developers, Researchers
 - [gpt-oss](<https://github.com/openai/gpt-oss>): OpenAI's open-weight reasoning models, in 120b and 20b sizes, with reference code to run them.
   <br>Status: listed · License: Apache-2.0 · Pricing: Free · For: Developers, Researchers
-- [Mistral Inference](<https://github.com/mistralai/mistral-inference>): Mistral AI's minimal code for running its open models. The license here covers the code, and each model has its own.
-  <br>Status: listed · License: Apache-2.0 · Pricing: Free · For: Developers, Researchers
 - [Qwen3](<https://github.com/QwenLM/Qwen3>): Alibaba's family of open-weight language models, with guides for running and fine-tuning them.
   <br>Status: listed · License: Apache-2.0 (Stated in the README; each model has its own license file.) · Pricing: Free · For: Developers, Researchers
 - [Transformers](<https://github.com/huggingface/transformers>): Hugging Face's Python library for loading, running and training models for text, images, audio and video.
@@ -78,7 +76,7 @@ licensed ([LICENSE](LICENSE)); the entries and generated files are CC0-1.0
   <br>Status: listed · License: Closed source · Pricing: Free and paid plans · For: Everyone
 - [Claude](<https://claude.com>): Anthropic's assistant for writing, analysis, code and files. There is a free plan and several paid ones.
   <br>Status: listed · License: Closed source · Pricing: Free and paid plans · For: Everyone
-- [LibreChat](<https://github.com/danny-avila/LibreChat>): A self-hosted chat app for several model providers, with agents, shared projects and artifacts.
+- [LibreChat](<https://github.com/LibreChat-AI/LibreChat>): A self-hosted chat app for several model providers, with agents, shared projects and artifacts.
   <br>Status: listed · License: MIT · Pricing: Free · For: Developers, Business
 - [Open WebUI](<https://github.com/open-webui/open-webui>): A self-hosted chat interface that works offline, with local models through Ollama or any API that follows the OpenAI format.
   <br>Status: listed · License: Custom license (Open WebUI License: BSD-style terms plus limits on removing its branding.) · Pricing: Free and paid plans · For: Developers, Business
