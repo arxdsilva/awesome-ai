@@ -1,0 +1,14 @@
+name: garak
+category: evals
+url: "https://github.com/NVIDIA/garak"
+repo: "https://github.com/NVIDIA/garak"
+summary: "NVIDIA's scanner for weaknesses in language models, such as prompt injection, data leaks and jailbreaks."
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: c4f36935c642
+affiliated: false

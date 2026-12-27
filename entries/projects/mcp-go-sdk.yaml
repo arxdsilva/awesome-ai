@@ -1,0 +1,15 @@
+name: MCP Go SDK
+category: mcp
+url: "https://github.com/modelcontextprotocol/go-sdk"
+repo: "https://github.com/modelcontextprotocol/go-sdk"
+summary: The official Go SDK for writing MCP servers and clients.
+audience: [developer]
+license: MIT AND Apache-2.0
+license_note: Moving from MIT to Apache-2.0; some older code is still MIT. Docs are CC-BY-4.0.
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: efaaa89e0814
+affiliated: false

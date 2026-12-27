@@ -1,0 +1,14 @@
+name: Jan
+category: inference
+url: "https://github.com/janhq/jan"
+repo: "https://github.com/janhq/jan"
+summary: A desktop app for downloading open models and chatting with them on your own computer.
+audience: [everyone]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-11-18"
+reviewed_commit: "49a84bdeaebd"
+affiliated: false

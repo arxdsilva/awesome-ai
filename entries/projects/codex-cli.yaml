@@ -1,0 +1,14 @@
+name: Codex CLI
+category: coding-agents
+url: "https://github.com/openai/codex"
+repo: "https://github.com/openai/codex"
+summary: "OpenAI's coding agent for the terminal, IDE and desktop. The code is open, and ChatGPT's free plan includes limited use."
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: f8cc658d4616
+affiliated: false

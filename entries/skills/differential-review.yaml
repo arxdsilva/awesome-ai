@@ -1,0 +1,16 @@
+name: Differential review
+category: security-ops
+url: "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review"
+repo: "https://github.com/trailofbits/skills"
+path: plugins/differential-review/skills/differential-review
+summary: "Trail of Bits' security review of a code change, including who calls the code and what its tests cover."
+audience: [developer]
+license: CC-BY-SA-4.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-10"
+reviewed_commit: c8b882174a4a
+agents: [Claude Code, Codex]
+install: npx skills add trailofbits/skills --skill differential-review
+runs_scripts: false
+affiliated: false

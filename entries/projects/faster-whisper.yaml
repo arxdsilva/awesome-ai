@@ -1,0 +1,14 @@
+name: faster-whisper
+category: voice-audio
+url: "https://github.com/SYSTRAN/faster-whisper"
+repo: "https://github.com/SYSTRAN/faster-whisper"
+summary: A rewrite of Whisper for faster transcription. Its authors report up to four times the speed at the same accuracy.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "619594221564"
+affiliated: false

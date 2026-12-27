@@ -1,0 +1,15 @@
+name: LiteLLM
+category: inference
+url: "https://github.com/BerriAI/litellm"
+repo: "https://github.com/BerriAI/litellm"
+summary: A gateway and Python SDK for calling over 100 model providers in the OpenAI format. The enterprise folder has a separate license.
+audience: [developer, business]
+license: MIT
+license_note: The enterprise folder has its own license.
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: b8ae733ab343
+affiliated: false

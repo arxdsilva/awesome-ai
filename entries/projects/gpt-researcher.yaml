@@ -1,0 +1,14 @@
+name: GPT Researcher
+category: productivity
+url: "https://github.com/assafelovic/gpt-researcher"
+repo: "https://github.com/assafelovic/gpt-researcher"
+summary: An agent that researches a question on the web or in local files and writes a report with citations.
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-19"
+reviewed_commit: "972de01cdb27"
+affiliated: false

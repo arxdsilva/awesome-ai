@@ -1,0 +1,14 @@
+name: Ollama
+category: inference
+url: "https://github.com/ollama/ollama"
+repo: "https://github.com/ollama/ollama"
+summary: Downloads and runs open models on your computer, with a cloud option.
+audience: [everyone]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "57ee644feeb2"
+affiliated: false

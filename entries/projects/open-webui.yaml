@@ -1,0 +1,15 @@
+name: Open WebUI
+category: assistants
+url: "https://github.com/open-webui/open-webui"
+repo: "https://github.com/open-webui/open-webui"
+summary: A self-hosted chat interface that works offline, with local models through Ollama or any API that follows the OpenAI format.
+audience: [developer, business]
+license: custom
+license_note: "Open WebUI License: BSD-style terms plus limits on removing its branding."
+open_source: false
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-18"
+reviewed_commit: "8f8ff29b4c6e"
+affiliated: false

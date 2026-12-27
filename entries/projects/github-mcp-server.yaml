@@ -1,0 +1,14 @@
+name: GitHub MCP Server
+category: mcp
+url: "https://github.com/github/github-mcp-server"
+repo: "https://github.com/github/github-mcp-server"
+summary: "GitHub's own server for letting an agent read code and work with issues, pull requests and Actions."
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: abadc771cdad
+affiliated: false

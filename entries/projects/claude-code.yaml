@@ -1,0 +1,13 @@
+name: Claude Code
+category: coding-agents
+url: "https://github.com/anthropics/claude-code"
+repo: "https://github.com/anthropics/claude-code"
+summary: "Anthropic's coding agent. It edits code, runs commands and handles git from the terminal or an IDE, and comes with paid Claude plans."
+audience: [developer]
+open_source: false
+pricing: paid
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "12922d7e5f82"
+affiliated: false

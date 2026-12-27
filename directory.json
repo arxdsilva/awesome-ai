@@ -1,0 +1,2516 @@
+{
+  "schema": 1,
+  "audiences": [
+    {
+      "slug": "developer",
+      "name": "Developers"
+    },
+    {
+      "slug": "creator",
+      "name": "Creators"
+    },
+    {
+      "slug": "business",
+      "name": "Business"
+    },
+    {
+      "slug": "researcher",
+      "name": "Researchers"
+    },
+    {
+      "slug": "everyone",
+      "name": "Everyone"
+    }
+  ],
+  "categories": [
+    {
+      "type": "project",
+      "slug": "models",
+      "name": "Models and model providers"
+    },
+    {
+      "type": "project",
+      "slug": "assistants",
+      "name": "Assistants and chat apps"
+    },
+    {
+      "type": "project",
+      "slug": "coding-agents",
+      "name": "Coding agents and dev tools"
+    },
+    {
+      "type": "project",
+      "slug": "agent-frameworks",
+      "name": "Agent frameworks and automation"
+    },
+    {
+      "type": "project",
+      "slug": "mcp",
+      "name": "MCP servers and integrations"
+    },
+    {
+      "type": "project",
+      "slug": "rag",
+      "name": "RAG, search and vector databases"
+    },
+    {
+      "type": "project",
+      "slug": "training",
+      "name": "Training, fine-tuning and datasets"
+    },
+    {
+      "type": "project",
+      "slug": "inference",
+      "name": "Inference, serving and local AI"
+    },
+    {
+      "type": "project",
+      "slug": "evals",
+      "name": "Evals, observability and security"
+    },
+    {
+      "type": "project",
+      "slug": "image-video",
+      "name": "Image, video and design"
+    },
+    {
+      "type": "project",
+      "slug": "voice-audio",
+      "name": "Voice, audio and music"
+    },
+    {
+      "type": "project",
+      "slug": "productivity",
+      "name": "Productivity, research and business"
+    },
+    {
+      "type": "skill",
+      "slug": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "type": "skill",
+      "slug": "data",
+      "name": "Data and analysis"
+    },
+    {
+      "type": "skill",
+      "slug": "writing",
+      "name": "Writing and content"
+    },
+    {
+      "type": "skill",
+      "slug": "marketing",
+      "name": "Marketing and sales"
+    },
+    {
+      "type": "skill",
+      "slug": "design",
+      "name": "Design and media"
+    },
+    {
+      "type": "skill",
+      "slug": "documents",
+      "name": "Documents and office work"
+    },
+    {
+      "type": "skill",
+      "slug": "research",
+      "name": "Research and learning"
+    },
+    {
+      "type": "skill",
+      "slug": "security-ops",
+      "name": "Security and ops"
+    }
+  ],
+  "entries": [
+    {
+      "slug": "gemma",
+      "type": "project",
+      "name": "Gemma",
+      "category": "models",
+      "url": "https://github.com/google-deepmind/gemma",
+      "repo": "https://github.com/google-deepmind/gemma",
+      "summary": "Google DeepMind's library for using and fine-tuning its Gemma open-weight models. The license here covers the library.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "5249d3f75a80",
+      "affiliated": false
+    },
+    {
+      "slug": "gpt-oss",
+      "type": "project",
+      "name": "gpt-oss",
+      "category": "models",
+      "url": "https://github.com/openai/gpt-oss",
+      "repo": "https://github.com/openai/gpt-oss",
+      "summary": "OpenAI's open-weight reasoning models, in 120b and 20b sizes, with reference code to run them.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-10-29",
+      "reviewed_commit": "277020131d52",
+      "affiliated": false
+    },
+    {
+      "slug": "mistral-inference",
+      "type": "project",
+      "name": "Mistral Inference",
+      "category": "models",
+      "url": "https://github.com/mistralai/mistral-inference",
+      "repo": "https://github.com/mistralai/mistral-inference",
+      "summary": "Mistral AI's minimal code for running its open models. The license here covers the code, and each model has its own.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-06-16",
+      "reviewed_commit": "9eaeb91c1745",
+      "affiliated": false
+    },
+    {
+      "slug": "qwen3",
+      "type": "project",
+      "name": "Qwen3",
+      "category": "models",
+      "url": "https://github.com/QwenLM/Qwen3",
+      "repo": "https://github.com/QwenLM/Qwen3",
+      "summary": "Alibaba's family of open-weight language models, with guides for running and fine-tuning them.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "license_note": "Stated in the README; each model has its own license file.",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-01-09",
+      "reviewed_commit": "7a2f61ffc7a2",
+      "affiliated": false
+    },
+    {
+      "slug": "transformers",
+      "type": "project",
+      "name": "Transformers",
+      "category": "models",
+      "url": "https://github.com/huggingface/transformers",
+      "repo": "https://github.com/huggingface/transformers",
+      "summary": "Hugging Face's Python library for loading, running and training models for text, images, audio and video.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "f49b28caecaa",
+      "affiliated": false
+    },
+    {
+      "slug": "anythingllm",
+      "type": "project",
+      "name": "AnythingLLM",
+      "category": "assistants",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "repo": "https://github.com/Mintplex-Labs/anything-llm",
+      "summary": "A desktop and self-hosted app for chatting with your documents and running agents.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-23",
+      "reviewed_commit": "14df84ade8d8",
+      "affiliated": false
+    },
+    {
+      "slug": "chatgpt",
+      "type": "project",
+      "name": "ChatGPT",
+      "category": "assistants",
+      "url": "https://chatgpt.com",
+      "summary": "OpenAI's assistant for chat, search, images, files and voice. There is a free plan and several paid ones.",
+      "audience": [
+        "everyone"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "claude",
+      "type": "project",
+      "name": "Claude",
+      "category": "assistants",
+      "url": "https://claude.com",
+      "summary": "Anthropic's assistant for writing, analysis, code and files. There is a free plan and several paid ones.",
+      "audience": [
+        "everyone"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "librechat",
+      "type": "project",
+      "name": "LibreChat",
+      "category": "assistants",
+      "url": "https://github.com/danny-avila/LibreChat",
+      "repo": "https://github.com/danny-avila/LibreChat",
+      "summary": "A self-hosted chat app for several model providers, with agents, shared projects and artifacts.",
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "94707095c46a",
+      "affiliated": false
+    },
+    {
+      "slug": "open-webui",
+      "type": "project",
+      "name": "Open WebUI",
+      "category": "assistants",
+      "url": "https://github.com/open-webui/open-webui",
+      "repo": "https://github.com/open-webui/open-webui",
+      "summary": "A self-hosted chat interface that works offline, with local models through Ollama or any API that follows the OpenAI format.",
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "license": "custom",
+      "license_note": "Open WebUI License: BSD-style terms plus limits on removing its branding.",
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-18",
+      "reviewed_commit": "8f8ff29b4c6e",
+      "affiliated": false
+    },
+    {
+      "slug": "agent-office",
+      "type": "project",
+      "name": "agent-office",
+      "category": "coding-agents",
+      "url": "https://github.com/arxdsilva/agent-office",
+      "repo": "https://github.com/arxdsilva/agent-office",
+      "summary": "A desktop app that keeps projects, sessions, memory and tasks in one encrypted local place for all your coding agents.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-10-18",
+      "reviewed_commit": "dff8e89c1b29",
+      "affiliated": true
+    },
+    {
+      "slug": "aider",
+      "type": "project",
+      "name": "Aider",
+      "category": "coding-agents",
+      "url": "https://github.com/Aider-AI/aider",
+      "repo": "https://github.com/Aider-AI/aider",
+      "summary": "Pair programming with a language model in the terminal, on a new or existing codebase.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-05-22",
+      "reviewed_commit": "5dc9490bb35f",
+      "affiliated": false
+    },
+    {
+      "slug": "claude-code",
+      "type": "project",
+      "name": "Claude Code",
+      "category": "coding-agents",
+      "url": "https://github.com/anthropics/claude-code",
+      "repo": "https://github.com/anthropics/claude-code",
+      "summary": "Anthropic's coding agent. It edits code, runs commands and handles git from the terminal or an IDE, and comes with paid Claude plans.",
+      "audience": [
+        "developer"
+      ],
+      "open_source": false,
+      "pricing": "paid",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "12922d7e5f82",
+      "affiliated": false
+    },
+    {
+      "slug": "cline",
+      "type": "project",
+      "name": "Cline",
+      "category": "coding-agents",
+      "url": "https://github.com/cline/cline",
+      "repo": "https://github.com/cline/cline",
+      "summary": "An open source coding agent for the IDE, terminal and desktop that asks for approval before it uses tools.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-16",
+      "reviewed_commit": "9989d14323e8",
+      "affiliated": false
+    },
+    {
+      "slug": "codex-cli",
+      "type": "project",
+      "name": "Codex CLI",
+      "category": "coding-agents",
+      "url": "https://github.com/openai/codex",
+      "repo": "https://github.com/openai/codex",
+      "summary": "OpenAI's coding agent for the terminal, IDE and desktop. The code is open, and ChatGPT's free plan includes limited use.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "f8cc658d4616",
+      "affiliated": false
+    },
+    {
+      "slug": "cursor",
+      "type": "project",
+      "name": "Cursor",
+      "category": "coding-agents",
+      "url": "https://cursor.com",
+      "summary": "A code editor built around AI agents, chat and completions. The free plan has limited use.",
+      "audience": [
+        "developer"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "ai-loops",
+      "type": "project",
+      "name": "loops",
+      "category": "coding-agents",
+      "url": "https://github.com/arxdsilva/ai-loops",
+      "repo": "https://github.com/arxdsilva/ai-loops",
+      "summary": "A plugin for coding agents that takes a ticket through research, planning, building and testing to a pull request with proof.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "23e43d0b04cf",
+      "affiliated": true
+    },
+    {
+      "slug": "opencode",
+      "type": "project",
+      "name": "opencode",
+      "category": "coding-agents",
+      "url": "https://github.com/anomalyco/opencode",
+      "repo": "https://github.com/anomalyco/opencode",
+      "summary": "An open source coding agent for the terminal.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-26",
+      "reviewed_commit": "f6527bae1a08",
+      "affiliated": false
+    },
+    {
+      "slug": "openhands",
+      "type": "project",
+      "name": "OpenHands",
+      "category": "coding-agents",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "repo": "https://github.com/OpenHands/OpenHands",
+      "summary": "A self-hosted control center for running coding agents locally, in containers or in the cloud.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "14d2b52a1266",
+      "affiliated": false
+    },
+    {
+      "slug": "adk-go",
+      "type": "project",
+      "name": "ADK for Go",
+      "category": "agent-frameworks",
+      "url": "https://github.com/google/adk-go",
+      "repo": "https://github.com/google/adk-go",
+      "summary": "Google's Agent Development Kit for Go: a code-first way to build, evaluate and deploy agents.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "6b958d337e23",
+      "affiliated": false
+    },
+    {
+      "slug": "crewai",
+      "type": "project",
+      "name": "CrewAI",
+      "category": "agent-frameworks",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "repo": "https://github.com/crewAIInc/crewAI",
+      "summary": "A Python framework for teams of role-based agents and event-driven flows.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "d5bde8b3e464",
+      "affiliated": false
+    },
+    {
+      "slug": "langgraph",
+      "type": "project",
+      "name": "LangGraph",
+      "category": "agent-frameworks",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "repo": "https://github.com/langchain-ai/langgraph",
+      "summary": "A low-level framework for building long-running agents that keep state.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "2d0dc8c66c5b",
+      "affiliated": false
+    },
+    {
+      "slug": "microsoft-agent-framework",
+      "type": "project",
+      "name": "Microsoft Agent Framework",
+      "category": "agent-frameworks",
+      "url": "https://github.com/microsoft/agent-framework",
+      "repo": "https://github.com/microsoft/agent-framework",
+      "summary": "Microsoft's framework for agents and multi-agent workflows in Python and .NET, with a separate Go SDK.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "7e23e3f1c7e8",
+      "affiliated": false
+    },
+    {
+      "slug": "n8n",
+      "type": "project",
+      "name": "n8n",
+      "category": "agent-frameworks",
+      "url": "https://github.com/n8n-io/n8n",
+      "repo": "https://github.com/n8n-io/n8n",
+      "summary": "A visual workflow builder with AI agents and over 1,500 integrations, self-hosted or in the cloud. The source is public, with limits on commercial use.",
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "license": "custom",
+      "license_note": "Sustainable Use License: internal and non-commercial use. Files marked .ee need an enterprise license.",
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "af2ecf24a5ce",
+      "affiliated": false
+    },
+    {
+      "slug": "openai-agents-sdk",
+      "type": "project",
+      "name": "OpenAI Agents SDK",
+      "category": "agent-frameworks",
+      "url": "https://github.com/openai/openai-agents-python",
+      "repo": "https://github.com/openai/openai-agents-python",
+      "summary": "A lightweight Python framework for multi-agent workflows with tools, guardrails and handoffs. It also works with other providers' models.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "fa042d96fbb2",
+      "affiliated": false
+    },
+    {
+      "slug": "pydantic-ai",
+      "type": "project",
+      "name": "Pydantic AI",
+      "category": "agent-frameworks",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "repo": "https://github.com/pydantic/pydantic-ai",
+      "summary": "A typed Python SDK for agents that lets you switch model providers without rewriting the agent.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "5d719e8162b6",
+      "affiliated": false
+    },
+    {
+      "slug": "context7",
+      "type": "project",
+      "name": "Context7",
+      "category": "mcp",
+      "url": "https://github.com/upstash/context7",
+      "repo": "https://github.com/upstash/context7",
+      "summary": "Gives coding agents current documentation for the libraries they use.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "3925157a3b3e",
+      "affiliated": false
+    },
+    {
+      "slug": "github-mcp-server",
+      "type": "project",
+      "name": "GitHub MCP Server",
+      "category": "mcp",
+      "url": "https://github.com/github/github-mcp-server",
+      "repo": "https://github.com/github/github-mcp-server",
+      "summary": "GitHub's own server for letting an agent read code and work with issues, pull requests and Actions.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "abadc771cdad",
+      "affiliated": false
+    },
+    {
+      "slug": "mcp-go-sdk",
+      "type": "project",
+      "name": "MCP Go SDK",
+      "category": "mcp",
+      "url": "https://github.com/modelcontextprotocol/go-sdk",
+      "repo": "https://github.com/modelcontextprotocol/go-sdk",
+      "summary": "The official Go SDK for writing MCP servers and clients.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT AND Apache-2.0",
+      "license_note": "Moving from MIT to Apache-2.0; some older code is still MIT. Docs are CC-BY-4.0.",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "efaaa89e0814",
+      "affiliated": false
+    },
+    {
+      "slug": "mcp-reference-servers",
+      "type": "project",
+      "name": "MCP reference servers",
+      "category": "mcp",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "repo": "https://github.com/modelcontextprotocol/servers",
+      "summary": "Small example servers from the MCP maintainers, meant for learning the protocol and not for production.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT AND Apache-2.0",
+      "license_note": "Moving from MIT to Apache-2.0; some older code is still MIT. Docs are CC-BY-4.0.",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "aeb33c4a7f97",
+      "affiliated": false
+    },
+    {
+      "slug": "playwright-mcp",
+      "type": "project",
+      "name": "Playwright MCP",
+      "category": "mcp",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "repo": "https://github.com/microsoft/playwright-mcp",
+      "summary": "Microsoft's server for browser automation. The agent reads the page as an accessibility tree, so it needs no screenshots.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-23",
+      "reviewed_commit": "5c51bcf7ed3e",
+      "affiliated": false
+    },
+    {
+      "slug": "prest",
+      "type": "project",
+      "name": "pREST",
+      "category": "mcp",
+      "url": "https://github.com/prest/prest",
+      "repo": "https://github.com/prest/prest",
+      "summary": "Turns a PostgreSQL or MySQL database into a REST API and a read-only MCP endpoint, with no backend code.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "7d3b956ad090",
+      "affiliated": true
+    },
+    {
+      "slug": "chroma",
+      "type": "project",
+      "name": "Chroma",
+      "category": "rag",
+      "url": "https://github.com/chroma-core/chroma",
+      "repo": "https://github.com/chroma-core/chroma",
+      "summary": "A search database for AI apps with a small API. It runs locally or as a hosted service.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-11-28",
+      "reviewed_commit": "de23e66316ca",
+      "affiliated": false
+    },
+    {
+      "slug": "milvus",
+      "type": "project",
+      "name": "Milvus",
+      "category": "rag",
+      "url": "https://github.com/milvus-io/milvus",
+      "repo": "https://github.com/milvus-io/milvus",
+      "summary": "A distributed vector database written in Go and C++, built for large collections.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "08a91922b5b7",
+      "affiliated": false
+    },
+    {
+      "slug": "pgvector",
+      "type": "project",
+      "name": "pgvector",
+      "category": "rag",
+      "url": "https://github.com/pgvector/pgvector",
+      "repo": "https://github.com/pgvector/pgvector",
+      "summary": "A Postgres extension for vector similarity search, so embeddings live next to the rest of your data.",
+      "audience": [
+        "developer"
+      ],
+      "license": "PostgreSQL",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "097668d9b15d",
+      "affiliated": false
+    },
+    {
+      "slug": "qdrant",
+      "type": "project",
+      "name": "Qdrant",
+      "category": "rag",
+      "url": "https://github.com/qdrant/qdrant",
+      "repo": "https://github.com/qdrant/qdrant",
+      "summary": "A vector database and similarity search engine that can store and filter on extra data for each vector.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "59dc45d1027f",
+      "affiliated": false
+    },
+    {
+      "slug": "weaviate",
+      "type": "project",
+      "name": "Weaviate",
+      "category": "rag",
+      "url": "https://github.com/weaviate/weaviate",
+      "repo": "https://github.com/weaviate/weaviate",
+      "summary": "A vector database that combines similarity search with keyword filters. Some enterprise features have a separate license.",
+      "audience": [
+        "developer"
+      ],
+      "license": "BSD-3-Clause",
+      "license_note": "The wl folder has an enterprise license.",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "734db69ad8ba",
+      "affiliated": false
+    },
+    {
+      "slug": "axolotl",
+      "type": "project",
+      "name": "Axolotl",
+      "category": "training",
+      "url": "https://github.com/axolotl-ai-cloud/axolotl",
+      "repo": "https://github.com/axolotl-ai-cloud/axolotl",
+      "summary": "A fine-tuning framework for language models, including LoRA, QLoRA and full training.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-23",
+      "reviewed_commit": "d57914cf6cf5",
+      "affiliated": false
+    },
+    {
+      "slug": "hf-datasets",
+      "type": "project",
+      "name": "Hugging Face Datasets",
+      "category": "training",
+      "url": "https://github.com/huggingface/datasets",
+      "repo": "https://github.com/huggingface/datasets",
+      "summary": "A Python library for loading public datasets in one line and preparing your own.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-23",
+      "reviewed_commit": "adb6f8cb6260",
+      "affiliated": false
+    },
+    {
+      "slug": "llama-factory",
+      "type": "project",
+      "name": "LlamaFactory",
+      "category": "training",
+      "url": "https://github.com/hiyouga/LlamaFactory",
+      "repo": "https://github.com/hiyouga/LlamaFactory",
+      "summary": "Fine-tunes more than 100 language models from a command line or a web page, without writing code.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "6f0ec85c4aca",
+      "affiliated": false
+    },
+    {
+      "slug": "trl",
+      "type": "project",
+      "name": "TRL",
+      "category": "training",
+      "url": "https://github.com/huggingface/trl",
+      "repo": "https://github.com/huggingface/trl",
+      "summary": "Hugging Face's library for post-training models with methods such as SFT, GRPO and DPO.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "9f10ff847fcd",
+      "affiliated": false
+    },
+    {
+      "slug": "unsloth",
+      "type": "project",
+      "name": "Unsloth",
+      "category": "training",
+      "url": "https://github.com/unslothai/unsloth",
+      "repo": "https://github.com/unslothai/unsloth",
+      "summary": "Runs and trains models on your own machine, from a desktop app or from code.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0 AND AGPL-3.0",
+      "license_note": "The core package is Apache-2.0. The desktop app and Studio UI are AGPL-3.0.",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "88b84a4f458c",
+      "affiliated": false
+    },
+    {
+      "slug": "jan",
+      "type": "project",
+      "name": "Jan",
+      "category": "inference",
+      "url": "https://github.com/janhq/jan",
+      "repo": "https://github.com/janhq/jan",
+      "summary": "A desktop app for downloading open models and chatting with them on your own computer.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-11-18",
+      "reviewed_commit": "49a84bdeaebd",
+      "affiliated": false
+    },
+    {
+      "slug": "litellm",
+      "type": "project",
+      "name": "LiteLLM",
+      "category": "inference",
+      "url": "https://github.com/BerriAI/litellm",
+      "repo": "https://github.com/BerriAI/litellm",
+      "summary": "A gateway and Python SDK for calling over 100 model providers in the OpenAI format. The enterprise folder has a separate license.",
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "license": "MIT",
+      "license_note": "The enterprise folder has its own license.",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "b8ae733ab343",
+      "affiliated": false
+    },
+    {
+      "slug": "llama-cpp",
+      "type": "project",
+      "name": "llama.cpp",
+      "category": "inference",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "repo": "https://github.com/ggml-org/llama.cpp",
+      "summary": "Runs language models with little setup on a wide range of hardware, from laptops to servers.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "b65472f40835",
+      "affiliated": false
+    },
+    {
+      "slug": "ollama",
+      "type": "project",
+      "name": "Ollama",
+      "category": "inference",
+      "url": "https://github.com/ollama/ollama",
+      "repo": "https://github.com/ollama/ollama",
+      "summary": "Downloads and runs open models on your computer, with a cloud option.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "57ee644feeb2",
+      "affiliated": false
+    },
+    {
+      "slug": "sglang",
+      "type": "project",
+      "name": "SGLang",
+      "category": "inference",
+      "url": "https://github.com/sgl-project/sglang",
+      "repo": "https://github.com/sgl-project/sglang",
+      "summary": "A serving framework for language, vision-language and diffusion models at large scale.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "eb5e1dfe32d4",
+      "affiliated": false
+    },
+    {
+      "slug": "vllm",
+      "type": "project",
+      "name": "vLLM",
+      "category": "inference",
+      "url": "https://github.com/vllm-project/vllm",
+      "repo": "https://github.com/vllm-project/vllm",
+      "summary": "A library and server for serving language models to many users at once.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "0e94d321cae6",
+      "affiliated": false
+    },
+    {
+      "slug": "deepeval",
+      "type": "project",
+      "name": "DeepEval",
+      "category": "evals",
+      "url": "https://github.com/confident-ai/deepeval",
+      "repo": "https://github.com/confident-ai/deepeval",
+      "summary": "A Python framework for writing tests for AI apps, in a style close to Pytest.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "3b6a94b1a5e8",
+      "affiliated": false
+    },
+    {
+      "slug": "garak",
+      "type": "project",
+      "name": "garak",
+      "category": "evals",
+      "url": "https://github.com/NVIDIA/garak",
+      "repo": "https://github.com/NVIDIA/garak",
+      "summary": "NVIDIA's scanner for weaknesses in language models, such as prompt injection, data leaks and jailbreaks.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "c4f36935c642",
+      "affiliated": false
+    },
+    {
+      "slug": "langfuse",
+      "type": "project",
+      "name": "Langfuse",
+      "category": "evals",
+      "url": "https://github.com/langfuse/langfuse",
+      "repo": "https://github.com/langfuse/langfuse",
+      "summary": "Traces, evaluates and tracks the cost of AI apps, in the cloud or self-hosted. The enterprise folders have a separate license.",
+      "audience": [
+        "developer",
+        "business"
+      ],
+      "license": "MIT",
+      "license_note": "The enterprise folders have their own license.",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "c2cd4f9fa094",
+      "affiliated": false
+    },
+    {
+      "slug": "phoenix",
+      "type": "project",
+      "name": "Phoenix",
+      "category": "evals",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "repo": "https://github.com/Arize-ai/phoenix",
+      "summary": "Traces agent runs and scores them with evaluators and human feedback. The source is public, but you can't offer it as a hosted service.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Elastic-2.0",
+      "open_source": false,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "562938eecd3f",
+      "affiliated": false
+    },
+    {
+      "slug": "promptfoo",
+      "type": "project",
+      "name": "promptfoo",
+      "category": "evals",
+      "url": "https://github.com/promptfoo/promptfoo",
+      "repo": "https://github.com/promptfoo/promptfoo",
+      "summary": "A command line tool for testing prompts and red-teaming AI apps. It is now part of OpenAI and still open source.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "c9d1324164a1",
+      "affiliated": false
+    },
+    {
+      "slug": "comfyui",
+      "type": "project",
+      "name": "ComfyUI",
+      "category": "image-video",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "repo": "https://github.com/Comfy-Org/ComfyUI",
+      "summary": "A node-based editor for generating images, video, 3D and audio with open models.",
+      "audience": [
+        "creator",
+        "developer"
+      ],
+      "license": "GPL-3.0",
+      "open_source": true,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "42fcf290e59d",
+      "affiliated": false
+    },
+    {
+      "slug": "diffusers",
+      "type": "project",
+      "name": "Diffusers",
+      "category": "image-video",
+      "url": "https://github.com/huggingface/diffusers",
+      "repo": "https://github.com/huggingface/diffusers",
+      "summary": "Hugging Face's Python library for running and training diffusion models.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-24",
+      "reviewed_commit": "0fe91f0368fa",
+      "affiliated": false
+    },
+    {
+      "slug": "invokeai",
+      "type": "project",
+      "name": "InvokeAI",
+      "category": "image-video",
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "repo": "https://github.com/invoke-ai/InvokeAI",
+      "summary": "An image and video studio that runs on your own hardware, with a layered canvas and masking.",
+      "audience": [
+        "creator"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "d709ad6ba65c",
+      "affiliated": false
+    },
+    {
+      "slug": "midjourney",
+      "type": "project",
+      "name": "Midjourney",
+      "category": "image-video",
+      "url": "https://www.midjourney.com",
+      "summary": "An image generator sold by subscription. The website has no free trial.",
+      "audience": [
+        "creator"
+      ],
+      "open_source": false,
+      "pricing": "paid",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "runway",
+      "type": "project",
+      "name": "Runway",
+      "category": "image-video",
+      "url": "https://runway.com",
+      "summary": "Tools for generating and editing AI video. The free plan has 125 credits that don't renew.",
+      "audience": [
+        "creator",
+        "business"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "elevenlabs",
+      "type": "project",
+      "name": "ElevenLabs",
+      "category": "voice-audio",
+      "url": "https://elevenlabs.io",
+      "summary": "Text to speech, transcription, sound effects and music. A commercial license starts with the paid plans.",
+      "audience": [
+        "creator",
+        "business",
+        "developer"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "faster-whisper",
+      "type": "project",
+      "name": "faster-whisper",
+      "category": "voice-audio",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "repo": "https://github.com/SYSTRAN/faster-whisper",
+      "summary": "A rewrite of Whisper for faster transcription. Its authors report up to four times the speed at the same accuracy.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "619594221564",
+      "affiliated": false
+    },
+    {
+      "slug": "suno",
+      "type": "project",
+      "name": "Suno",
+      "category": "voice-audio",
+      "url": "https://suno.com",
+      "summary": "Makes full songs from a text prompt. Songs from the free plan can't be used commercially.",
+      "audience": [
+        "creator"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "whisper",
+      "type": "project",
+      "name": "Whisper",
+      "category": "voice-audio",
+      "url": "https://github.com/openai/whisper",
+      "repo": "https://github.com/openai/whisper",
+      "summary": "OpenAI's speech recognition model. It transcribes many languages, translates speech and identifies the language.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-08-31",
+      "reviewed_commit": "86098128c0b4",
+      "affiliated": false
+    },
+    {
+      "slug": "whisper-cpp",
+      "type": "project",
+      "name": "whisper.cpp",
+      "category": "voice-audio",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "repo": "https://github.com/ggml-org/whisper.cpp",
+      "summary": "Whisper in plain C and C++ with no dependencies, tuned for Apple Silicon and other hardware.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "c331e9ca30b5",
+      "affiliated": false
+    },
+    {
+      "slug": "docling",
+      "type": "project",
+      "name": "Docling",
+      "category": "productivity",
+      "url": "https://github.com/docling-project/docling",
+      "repo": "https://github.com/docling-project/docling",
+      "summary": "Turns PDF, Office, HTML, image and audio files into structured data that AI tools can use.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-25",
+      "reviewed_commit": "078f9e9f61ea",
+      "affiliated": false
+    },
+    {
+      "slug": "gpt-researcher",
+      "type": "project",
+      "name": "GPT Researcher",
+      "category": "productivity",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "repo": "https://github.com/assafelovic/gpt-researcher",
+      "summary": "An agent that researches a question on the web or in local files and writes a report with citations.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-19",
+      "reviewed_commit": "972de01cdb27",
+      "affiliated": false
+    },
+    {
+      "slug": "markitdown",
+      "type": "project",
+      "name": "MarkItDown",
+      "category": "productivity",
+      "url": "https://github.com/microsoft/markitdown",
+      "repo": "https://github.com/microsoft/markitdown",
+      "summary": "Microsoft's Python tool for converting files to Markdown for language models.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-14",
+      "reviewed_commit": "3ad018d01cdd",
+      "affiliated": false
+    },
+    {
+      "slug": "notebooklm",
+      "type": "project",
+      "name": "NotebookLM",
+      "category": "productivity",
+      "url": "https://notebooklm.google.com",
+      "summary": "Google's research notebook that answers from the sources you add. Google AI plans raise its limits.",
+      "audience": [
+        "everyone"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "perplexity",
+      "type": "project",
+      "name": "Perplexity",
+      "category": "productivity",
+      "url": "https://www.perplexity.ai",
+      "summary": "A search engine that writes answers with citations. The free plan has a small number of advanced searches.",
+      "audience": [
+        "everyone"
+      ],
+      "open_source": false,
+      "pricing": "freemium",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "affiliated": false
+    },
+    {
+      "slug": "code-review-and-quality",
+      "type": "skill",
+      "name": "Code review and quality",
+      "category": "engineering",
+      "url": "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality",
+      "repo": "https://github.com/addyosmani/agent-skills",
+      "path": "skills/code-review-and-quality",
+      "summary": "Reviews a change from several angles before it is merged.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "702dac3bb228",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot",
+        "Cline"
+      ],
+      "install": "npx skills add addyosmani/agent-skills --skill code-review-and-quality",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "mcp-builder",
+      "type": "skill",
+      "name": "MCP builder",
+      "category": "engineering",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/mcp-builder",
+      "summary": "A guide for building MCP servers in Python or TypeScript.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/mcp-builder/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill mcp-builder",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "postgres-best-practices",
+      "type": "skill",
+      "name": "Postgres best practices",
+      "category": "engineering",
+      "url": "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices",
+      "repo": "https://github.com/supabase/agent-skills",
+      "path": "skills/supabase-postgres-best-practices",
+      "summary": "Supabase's rules for schema design, migrations and queries, for Postgres running anywhere.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-10-02",
+      "reviewed_commit": "c9be0e931b79",
+      "agents": [
+        "Claude Code",
+        "GitHub Copilot",
+        "Cursor",
+        "Cline"
+      ],
+      "install": "npx skills add supabase/agent-skills --skill supabase-postgres-best-practices",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "react-best-practices",
+      "type": "skill",
+      "name": "React best practices",
+      "category": "engineering",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "path": "skills/react-best-practices",
+      "summary": "Vercel's performance guidelines for writing and reviewing React and Next.js code.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "license_note": "Stated in the README; the repo has no license file.",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "18e8440f8e9e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode"
+      ],
+      "install": "npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "systematic-debugging",
+      "type": "skill",
+      "name": "Systematic debugging",
+      "category": "engineering",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging",
+      "repo": "https://github.com/obra/superpowers",
+      "path": "skills/systematic-debugging",
+      "summary": "Makes the agent find the cause of a bug before it proposes a fix.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "522986dabe61",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "install": "npx skills add obra/superpowers --skill systematic-debugging",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "terraform-style-guide",
+      "type": "skill",
+      "name": "Terraform style guide",
+      "category": "engineering",
+      "url": "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-style-guide",
+      "repo": "https://github.com/hashicorp/agent-skills",
+      "path": "plugins/terraform/skills/terraform-style-guide",
+      "summary": "Writes and reviews Terraform code using HashiCorp's own style conventions.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MPL-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-11-03",
+      "reviewed_commit": "5e30fa5c867b",
+      "agents": [
+        "Claude Code",
+        "GitHub Copilot",
+        "Cursor",
+        "OpenCode"
+      ],
+      "install": "npx skills add hashicorp/agent-skills --skill terraform-style-guide",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "test-driven-development",
+      "type": "skill",
+      "name": "Test-driven development",
+      "category": "engineering",
+      "url": "https://github.com/obra/superpowers/tree/main/skills/test-driven-development",
+      "repo": "https://github.com/obra/superpowers",
+      "path": "skills/test-driven-development",
+      "summary": "Makes the agent write a failing test before it writes the code.",
+      "audience": [
+        "developer"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "522986dabe61",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "install": "npx skills add obra/superpowers --skill test-driven-development",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "webapp-testing",
+      "type": "skill",
+      "name": "Web app testing",
+      "category": "engineering",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/webapp-testing",
+      "summary": "Tests local web apps with Playwright, including screenshots and browser logs.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/webapp-testing/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill webapp-testing",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "exploratory-data-analysis",
+      "type": "skill",
+      "name": "Exploratory data analysis",
+      "category": "data",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/exploratory-data-analysis",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/exploratory-data-analysis",
+      "summary": "Profiles scientific data files on your machine and checks for missing values, outliers and leakage.",
+      "audience": [
+        "researcher",
+        "business"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill exploratory-data-analysis",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "huggingface-datasets",
+      "type": "skill",
+      "name": "Hugging Face datasets",
+      "category": "data",
+      "url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets",
+      "repo": "https://github.com/huggingface/skills",
+      "path": "skills/huggingface-datasets",
+      "summary": "Reads, searches and filters datasets through the Hugging Face Dataset Viewer API.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-17",
+      "reviewed_commit": "a36995947892",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "install": "npx skills add huggingface/skills --skill huggingface-datasets",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "scientific-visualization",
+      "type": "skill",
+      "name": "Scientific visualization",
+      "category": "data",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-visualization",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/scientific-visualization",
+      "summary": "Makes and checks figures for papers with Matplotlib, Seaborn or Plotly.",
+      "audience": [
+        "researcher"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill scientific-visualization",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "statistical-analysis",
+      "type": "skill",
+      "name": "Statistical analysis",
+      "category": "data",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/statistical-analysis",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/statistical-analysis",
+      "summary": "Helps choose a statistical test, check its assumptions and report the result in APA style.",
+      "audience": [
+        "researcher"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill statistical-analysis",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "doc-coauthoring",
+      "type": "skill",
+      "name": "Doc co-authoring",
+      "category": "writing",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/doc-coauthoring",
+      "summary": "Walks you through writing a proposal, spec or decision doc, then checks that it works for a new reader.",
+      "audience": [
+        "business",
+        "developer"
+      ],
+      "license": "unclear",
+      "license_note": "The skill has no license file, and the repo says only that many of its skills are Apache-2.0.",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill doc-coauthoring",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "humanizer",
+      "type": "skill",
+      "name": "Humanizer",
+      "category": "writing",
+      "url": "https://github.com/blader/humanizer/tree/main/skills/humanizer",
+      "repo": "https://github.com/blader/humanizer",
+      "path": "skills/humanizer",
+      "summary": "Rewrites AI-sounding prose so it reads like the writer, without changing what it says.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-20",
+      "reviewed_commit": "772ddef05eac",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Claude"
+      ],
+      "install": "npx skills add blader/humanizer --skill humanizer",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "internal-comms",
+      "type": "skill",
+      "name": "Internal comms",
+      "category": "writing",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/internal-comms",
+      "summary": "Templates for status reports, leadership updates, newsletters and incident reports.",
+      "audience": [
+        "business"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/internal-comms/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill internal-comms",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "writing-guidelines",
+      "type": "skill",
+      "name": "Writing guidelines",
+      "category": "writing",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "path": "skills/writing-guidelines",
+      "summary": "Reviews docs and prose against Vercel's writing handbook.",
+      "audience": [
+        "creator",
+        "developer"
+      ],
+      "license": "MIT",
+      "license_note": "Stated in the README; the repo has no license file.",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "18e8440f8e9e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode"
+      ],
+      "install": "npx skills add vercel-labs/agent-skills --skill writing-guidelines",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "cold-email",
+      "type": "skill",
+      "name": "Cold email",
+      "category": "marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": "skills/cold-email",
+      "summary": "Writes B2B outbound emails and follow-ups, and checks sending setup.",
+      "audience": [
+        "business"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "52e78c716af7",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Windsurf"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills --skill cold-email",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "conversion-optimization",
+      "type": "skill",
+      "name": "Conversion optimization",
+      "category": "marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cro",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": "skills/cro",
+      "summary": "Finds what to change first on a page or form that isn't converting.",
+      "audience": [
+        "business"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "52e78c716af7",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Windsurf"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills --skill cro",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "copywriting",
+      "type": "skill",
+      "name": "Copywriting",
+      "category": "marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": "skills/copywriting",
+      "summary": "Writes and rewrites copy for home, landing, pricing and feature pages.",
+      "audience": [
+        "business",
+        "creator"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "52e78c716af7",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Windsurf"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills --skill copywriting",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "paid-ads",
+      "type": "skill",
+      "name": "Paid ads",
+      "category": "marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": "skills/ads",
+      "summary": "Plans and fixes paid campaigns on Google, Meta and LinkedIn.",
+      "audience": [
+        "business"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "52e78c716af7",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Windsurf"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills --skill ads",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "seo-audit",
+      "type": "skill",
+      "name": "SEO audit",
+      "category": "marketing",
+      "url": "https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "path": "skills/seo-audit",
+      "summary": "Diagnoses why a page doesn't rank or why traffic dropped, from technical setup to page titles.",
+      "audience": [
+        "business",
+        "creator"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "52e78c716af7",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Windsurf"
+      ],
+      "install": "npx skills add coreyhaines31/marketingskills --skill seo-audit",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "algorithmic-art",
+      "type": "skill",
+      "name": "Algorithmic art",
+      "category": "design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/algorithmic-art",
+      "summary": "Makes generative art with p5.js, with settings you can change.",
+      "audience": [
+        "creator"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/algorithmic-art/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill algorithmic-art",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "canvas-design",
+      "type": "skill",
+      "name": "Canvas design",
+      "category": "design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/canvas-design",
+      "summary": "Makes posters and other static art as PNG or PDF files.",
+      "audience": [
+        "creator"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/canvas-design/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill canvas-design",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "frontend-design",
+      "type": "skill",
+      "name": "Frontend design",
+      "category": "design",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/frontend-design",
+      "summary": "Guides visual choices for new or existing interfaces so they don't look like a template.",
+      "audience": [
+        "developer",
+        "creator"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/frontend-design/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill frontend-design",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "stitch-generate-design",
+      "type": "skill",
+      "name": "Stitch design",
+      "category": "design",
+      "url": "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/generate-design",
+      "repo": "https://github.com/google-labs-code/stitch-skills",
+      "path": "plugins/stitch-design/skills/generate-design",
+      "summary": "Generates and edits app screens with Google Stitch. It needs the Stitch MCP server. The command lets you pick from all 16 Stitch skills.",
+      "audience": [
+        "developer",
+        "creator"
+      ],
+      "license": "Apache-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "5f0a59a4b58f",
+      "agents": [
+        "Google Antigravity",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot",
+        "OpenCode"
+      ],
+      "install": "npx skills add google-labs-code/stitch-skills",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "web-design-guidelines",
+      "type": "skill",
+      "name": "Web design guidelines",
+      "category": "design",
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "path": "skills/web-design-guidelines",
+      "summary": "Checks interface code against Vercel's guidelines, including accessibility.",
+      "audience": [
+        "developer",
+        "creator"
+      ],
+      "license": "MIT",
+      "license_note": "Stated in the README; the repo has no license file.",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-11",
+      "reviewed_commit": "18e8440f8e9e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode"
+      ],
+      "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "xlsx",
+      "type": "skill",
+      "name": "Excel spreadsheets",
+      "category": "documents",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/xlsx",
+      "summary": "Creates, cleans and edits spreadsheets, including formulas and charts.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/xlsx/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill xlsx",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "pdf",
+      "type": "skill",
+      "name": "PDF files",
+      "category": "documents",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pdf",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/pdf",
+      "summary": "Reads, merges, splits, fills and creates PDF files.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/pdf/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill pdf",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "pptx",
+      "type": "skill",
+      "name": "PowerPoint decks",
+      "category": "documents",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/pptx",
+      "summary": "Creates, reads and edits PowerPoint files.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/pptx/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill pptx",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "docx",
+      "type": "skill",
+      "name": "Word documents",
+      "category": "documents",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "repo": "https://github.com/anthropics/skills",
+      "path": "skills/docx",
+      "summary": "Creates, reads and edits Word files.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "license_file": "skills/docx/LICENSE.txt",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "719bc4d77075",
+      "agents": [
+        "Claude",
+        "Claude Code"
+      ],
+      "install": "npx skills add anthropics/skills --skill docx",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "citation-management",
+      "type": "skill",
+      "name": "Citation management",
+      "category": "research",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/citation-management",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/citation-management",
+      "summary": "Finds papers, checks citations and writes BibTeX entries.",
+      "audience": [
+        "researcher"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill citation-management",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "huggingface-papers",
+      "type": "skill",
+      "name": "Hugging Face papers",
+      "category": "research",
+      "url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-papers",
+      "repo": "https://github.com/huggingface/skills",
+      "path": "skills/huggingface-papers",
+      "summary": "Reads and summarizes AI papers from Hugging Face or arXiv links.",
+      "audience": [
+        "researcher",
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-17",
+      "reviewed_commit": "a36995947892",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "install": "npx skills add huggingface/skills --skill huggingface-papers",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "literature-review",
+      "type": "skill",
+      "name": "Literature review",
+      "category": "research",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/literature-review",
+      "summary": "Searches PubMed, arXiv and other sources and writes a systematic or narrative review.",
+      "audience": [
+        "researcher"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill literature-review",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "peer-review",
+      "type": "skill",
+      "name": "Peer review",
+      "category": "research",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/peer-review",
+      "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "path": "skills/peer-review",
+      "summary": "Drafts a structured review of a manuscript, with checks on methods and statistics.",
+      "audience": [
+        "researcher"
+      ],
+      "license": "MIT",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-21",
+      "reviewed_commit": "e4e38c16181e",
+      "agents": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Google Antigravity"
+      ],
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill peer-review",
+      "runs_scripts": true,
+      "affiliated": false
+    },
+    {
+      "slug": "differential-review",
+      "type": "skill",
+      "name": "Differential review",
+      "category": "security-ops",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/differential-review/skills/differential-review",
+      "repo": "https://github.com/trailofbits/skills",
+      "path": "plugins/differential-review/skills/differential-review",
+      "summary": "Trail of Bits' security review of a code change, including who calls the code and what its tests cover.",
+      "audience": [
+        "developer"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-10",
+      "reviewed_commit": "c8b882174a4a",
+      "agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install": "npx skills add trailofbits/skills --skill differential-review",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "false-positive-check",
+      "type": "skill",
+      "name": "False positive check",
+      "category": "security-ops",
+      "url": "https://github.com/trailofbits/skills/tree/main/plugins/fp-check/skills/fp-check",
+      "repo": "https://github.com/trailofbits/skills",
+      "path": "plugins/fp-check/skills/fp-check",
+      "summary": "Decides whether a suspected security bug is real, with evidence for each verdict.",
+      "audience": [
+        "developer"
+      ],
+      "license": "CC-BY-SA-4.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-10",
+      "reviewed_commit": "c8b882174a4a",
+      "agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install": "npx skills add trailofbits/skills --skill fp-check",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "github-actions-security",
+      "type": "skill",
+      "name": "GitHub Actions security review",
+      "category": "security-ops",
+      "url": "https://github.com/getsentry/skills/tree/main/skills/gha-security-review",
+      "repo": "https://github.com/getsentry/skills",
+      "path": "skills/gha-security-review",
+      "summary": "Checks GitHub Actions workflows for injection, stolen credentials and unsafe triggers.",
+      "audience": [
+        "developer"
+      ],
+      "license": "Apache-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "6bc9c0e69772",
+      "agents": [
+        "Claude Code",
+        "Cursor",
+        "Cline",
+        "GitHub Copilot"
+      ],
+      "install": "npx skills add getsentry/skills --skill gha-security-review",
+      "runs_scripts": false,
+      "affiliated": false
+    },
+    {
+      "slug": "skill-scanner",
+      "type": "skill",
+      "name": "Skill scanner",
+      "category": "security-ops",
+      "url": "https://github.com/getsentry/skills/tree/main/skills/skill-scanner",
+      "repo": "https://github.com/getsentry/skills",
+      "path": "skills/skill-scanner",
+      "summary": "Checks whether another agent skill is safe to install.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "Apache-2.0",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-22",
+      "reviewed_commit": "6bc9c0e69772",
+      "agents": [
+        "Claude Code",
+        "Cursor",
+        "Cline",
+        "GitHub Copilot"
+      ],
+      "install": "npx skills add getsentry/skills --skill skill-scanner",
+      "runs_scripts": true,
+      "affiliated": false
+    }
+  ]
+}

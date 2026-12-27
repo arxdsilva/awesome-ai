@@ -1,0 +1,14 @@
+name: LangGraph
+category: agent-frameworks
+url: "https://github.com/langchain-ai/langgraph"
+repo: "https://github.com/langchain-ai/langgraph"
+summary: A low-level framework for building long-running agents that keep state.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "2d0dc8c66c5b"
+affiliated: false

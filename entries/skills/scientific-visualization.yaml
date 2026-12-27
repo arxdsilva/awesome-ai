@@ -1,0 +1,16 @@
+name: Scientific visualization
+category: data
+url: "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/scientific-visualization"
+repo: "https://github.com/K-Dense-AI/scientific-agent-skills"
+path: skills/scientific-visualization
+summary: Makes and checks figures for papers with Matplotlib, Seaborn or Plotly.
+audience: [researcher]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: e4e38c16181e
+agents: [Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity]
+install: npx skills add K-Dense-AI/scientific-agent-skills --skill scientific-visualization
+runs_scripts: true
+affiliated: false

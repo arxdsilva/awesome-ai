@@ -1,0 +1,14 @@
+name: Gemma
+category: models
+url: "https://github.com/google-deepmind/gemma"
+repo: "https://github.com/google-deepmind/gemma"
+summary: "Google DeepMind's library for using and fine-tuning its Gemma open-weight models. The license here covers the library."
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "5249d3f75a80"
+affiliated: false

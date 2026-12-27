@@ -1,0 +1,16 @@
+name: Skill scanner
+category: security-ops
+url: "https://github.com/getsentry/skills/tree/main/skills/skill-scanner"
+repo: "https://github.com/getsentry/skills"
+path: skills/skill-scanner
+summary: Checks whether another agent skill is safe to install.
+audience: [everyone]
+license: Apache-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "6bc9c0e69772"
+agents: [Claude Code, Cursor, Cline, GitHub Copilot]
+install: npx skills add getsentry/skills --skill skill-scanner
+runs_scripts: true
+affiliated: false

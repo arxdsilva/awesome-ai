@@ -1,0 +1,14 @@
+name: LibreChat
+category: assistants
+url: "https://github.com/danny-avila/LibreChat"
+repo: "https://github.com/danny-avila/LibreChat"
+summary: A self-hosted chat app for several model providers, with agents, shared projects and artifacts.
+audience: [developer, business]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: "94707095c46a"
+affiliated: false

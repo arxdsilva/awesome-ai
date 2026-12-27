@@ -1,0 +1,14 @@
+name: Phoenix
+category: evals
+url: "https://github.com/Arize-ai/phoenix"
+repo: "https://github.com/Arize-ai/phoenix"
+summary: "Traces agent runs and scores them with evaluators and human feedback. The source is public, but you can't offer it as a hosted service."
+audience: [developer]
+license: Elastic-2.0
+open_source: false
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "562938eecd3f"
+affiliated: false

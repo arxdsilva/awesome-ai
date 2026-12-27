@@ -1,0 +1,14 @@
+name: loops
+category: coding-agents
+url: "https://github.com/arxdsilva/ai-loops"
+repo: "https://github.com/arxdsilva/ai-loops"
+summary: A plugin for coding agents that takes a ticket through research, planning, building and testing to a pull request with proof.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "23e43d0b04cf"
+affiliated: true

@@ -1,0 +1,14 @@
+name: DeepEval
+category: evals
+url: "https://github.com/confident-ai/deepeval"
+repo: "https://github.com/confident-ai/deepeval"
+summary: A Python framework for writing tests for AI apps, in a style close to Pytest.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "3b6a94b1a5e8"
+affiliated: false

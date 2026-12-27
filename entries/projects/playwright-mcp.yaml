@@ -1,0 +1,14 @@
+name: Playwright MCP
+category: mcp
+url: "https://github.com/microsoft/playwright-mcp"
+repo: "https://github.com/microsoft/playwright-mcp"
+summary: "Microsoft's server for browser automation. The agent reads the page as an accessibility tree, so it needs no screenshots."
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-23"
+reviewed_commit: "5c51bcf7ed3e"
+affiliated: false

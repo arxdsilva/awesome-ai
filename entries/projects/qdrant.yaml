@@ -1,0 +1,14 @@
+name: Qdrant
+category: rag
+url: "https://github.com/qdrant/qdrant"
+repo: "https://github.com/qdrant/qdrant"
+summary: A vector database and similarity search engine that can store and filter on extra data for each vector.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "59dc45d1027f"
+affiliated: false

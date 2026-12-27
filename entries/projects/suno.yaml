@@ -1,0 +1,10 @@
+name: Suno
+category: voice-audio
+url: "https://suno.com"
+summary: "Makes full songs from a text prompt. Songs from the free plan can't be used commercially."
+audience: [creator]
+open_source: false
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+affiliated: false

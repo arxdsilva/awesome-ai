@@ -1,0 +1,14 @@
+name: opencode
+category: coding-agents
+url: "https://github.com/anomalyco/opencode"
+repo: "https://github.com/anomalyco/opencode"
+summary: An open source coding agent for the terminal.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-26"
+reviewed_commit: f6527bae1a08
+affiliated: false

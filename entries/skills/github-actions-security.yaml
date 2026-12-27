@@ -1,0 +1,16 @@
+name: GitHub Actions security review
+category: security-ops
+url: "https://github.com/getsentry/skills/tree/main/skills/gha-security-review"
+repo: "https://github.com/getsentry/skills"
+path: skills/gha-security-review
+summary: Checks GitHub Actions workflows for injection, stolen credentials and unsafe triggers.
+audience: [developer]
+license: Apache-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "6bc9c0e69772"
+agents: [Claude Code, Cursor, Cline, GitHub Copilot]
+install: npx skills add getsentry/skills --skill gha-security-review
+runs_scripts: false
+affiliated: false

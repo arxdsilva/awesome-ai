@@ -1,0 +1,15 @@
+name: n8n
+category: agent-frameworks
+url: "https://github.com/n8n-io/n8n"
+repo: "https://github.com/n8n-io/n8n"
+summary: A visual workflow builder with AI agents and over 1,500 integrations, self-hosted or in the cloud. The source is public, with limits on commercial use.
+audience: [developer, business]
+license: custom
+license_note: "Sustainable Use License: internal and non-commercial use. Files marked .ee need an enterprise license."
+open_source: false
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: af2ecf24a5ce
+affiliated: false

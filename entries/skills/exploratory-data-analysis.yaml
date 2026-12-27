@@ -1,0 +1,16 @@
+name: Exploratory data analysis
+category: data
+url: "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/exploratory-data-analysis"
+repo: "https://github.com/K-Dense-AI/scientific-agent-skills"
+path: skills/exploratory-data-analysis
+summary: Profiles scientific data files on your machine and checks for missing values, outliers and leakage.
+audience: [researcher, business]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: e4e38c16181e
+agents: [Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity]
+install: npx skills add K-Dense-AI/scientific-agent-skills --skill exploratory-data-analysis
+runs_scripts: true
+affiliated: false

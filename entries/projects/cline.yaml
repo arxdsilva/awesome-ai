@@ -1,0 +1,14 @@
+name: Cline
+category: coding-agents
+url: "https://github.com/cline/cline"
+repo: "https://github.com/cline/cline"
+summary: An open source coding agent for the IDE, terminal and desktop that asks for approval before it uses tools.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-16"
+reviewed_commit: "9989d14323e8"
+affiliated: false

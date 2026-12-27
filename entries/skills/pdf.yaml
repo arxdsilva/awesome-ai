@@ -1,0 +1,17 @@
+name: PDF files
+category: documents
+url: "https://github.com/anthropics/skills/tree/main/skills/pdf"
+repo: "https://github.com/anthropics/skills"
+path: skills/pdf
+summary: Reads, merges, splits, fills and creates PDF files.
+audience: [everyone]
+license: Apache-2.0
+license_file: skills/pdf/LICENSE.txt
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "719bc4d77075"
+agents: [Claude, Claude Code]
+install: npx skills add anthropics/skills --skill pdf
+runs_scripts: true
+affiliated: false

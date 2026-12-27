@@ -1,0 +1,14 @@
+name: Axolotl
+category: training
+url: "https://github.com/axolotl-ai-cloud/axolotl"
+repo: "https://github.com/axolotl-ai-cloud/axolotl"
+summary: A fine-tuning framework for language models, including LoRA, QLoRA and full training.
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-23"
+reviewed_commit: d57914cf6cf5
+affiliated: false

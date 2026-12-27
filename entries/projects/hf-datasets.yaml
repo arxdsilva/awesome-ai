@@ -1,0 +1,14 @@
+name: Hugging Face Datasets
+category: training
+url: "https://github.com/huggingface/datasets"
+repo: "https://github.com/huggingface/datasets"
+summary: A Python library for loading public datasets in one line and preparing your own.
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-23"
+reviewed_commit: adb6f8cb6260
+affiliated: false

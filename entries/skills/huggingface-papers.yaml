@@ -1,0 +1,16 @@
+name: Hugging Face papers
+category: research
+url: "https://github.com/huggingface/skills/tree/main/skills/huggingface-papers"
+repo: "https://github.com/huggingface/skills"
+path: skills/huggingface-papers
+summary: Reads and summarizes AI papers from Hugging Face or arXiv links.
+audience: [researcher, developer]
+license: Apache-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-17"
+reviewed_commit: a36995947892
+agents: [Claude Code, Codex, Cursor, Gemini CLI]
+install: npx skills add huggingface/skills --skill huggingface-papers
+runs_scripts: false
+affiliated: false

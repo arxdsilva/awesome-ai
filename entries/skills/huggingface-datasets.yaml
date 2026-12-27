@@ -1,0 +1,16 @@
+name: Hugging Face datasets
+category: data
+url: "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets"
+repo: "https://github.com/huggingface/skills"
+path: skills/huggingface-datasets
+summary: Reads, searches and filters datasets through the Hugging Face Dataset Viewer API.
+audience: [developer, researcher]
+license: Apache-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-17"
+reviewed_commit: a36995947892
+agents: [Claude Code, Codex, Cursor, Gemini CLI]
+install: npx skills add huggingface/skills --skill huggingface-datasets
+runs_scripts: false
+affiliated: false

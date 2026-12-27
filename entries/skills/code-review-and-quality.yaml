@@ -1,0 +1,16 @@
+name: Code review and quality
+category: engineering
+url: "https://github.com/addyosmani/agent-skills/tree/main/skills/code-review-and-quality"
+repo: "https://github.com/addyosmani/agent-skills"
+path: skills/code-review-and-quality
+summary: Reviews a change from several angles before it is merged.
+audience: [developer]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "702dac3bb228"
+agents: [Claude Code, Codex, Cursor, GitHub Copilot, Cline]
+install: npx skills add addyosmani/agent-skills --skill code-review-and-quality
+runs_scripts: false
+affiliated: false

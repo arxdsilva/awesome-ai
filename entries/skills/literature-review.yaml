@@ -1,0 +1,16 @@
+name: Literature review
+category: research
+url: "https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/literature-review"
+repo: "https://github.com/K-Dense-AI/scientific-agent-skills"
+path: skills/literature-review
+summary: Searches PubMed, arXiv and other sources and writes a systematic or narrative review.
+audience: [researcher]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: e4e38c16181e
+agents: [Claude Code, Codex, Cursor, Gemini CLI, Google Antigravity]
+install: npx skills add K-Dense-AI/scientific-agent-skills --skill literature-review
+runs_scripts: true
+affiliated: false

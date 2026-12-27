@@ -1,0 +1,16 @@
+name: Test-driven development
+category: engineering
+url: "https://github.com/obra/superpowers/tree/main/skills/test-driven-development"
+repo: "https://github.com/obra/superpowers"
+path: skills/test-driven-development
+summary: Makes the agent write a failing test before it writes the code.
+audience: [developer]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-11"
+reviewed_commit: "522986dabe61"
+agents: [Claude Code, Codex, Cursor]
+install: npx skills add obra/superpowers --skill test-driven-development
+runs_scripts: false
+affiliated: false

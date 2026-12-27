@@ -1,0 +1,14 @@
+name: Context7
+category: mcp
+url: "https://github.com/upstash/context7"
+repo: "https://github.com/upstash/context7"
+summary: Gives coding agents current documentation for the libraries they use.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "3925157a3b3e"
+affiliated: false

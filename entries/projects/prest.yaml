@@ -1,0 +1,14 @@
+name: pREST
+category: mcp
+url: "https://github.com/prest/prest"
+repo: "https://github.com/prest/prest"
+summary: Turns a PostgreSQL or MySQL database into a REST API and a read-only MCP endpoint, with no backend code.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: "7d3b956ad090"
+affiliated: true

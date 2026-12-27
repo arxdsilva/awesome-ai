@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "audiences": [
+    {
+      "slug": "developer",
+      "name": "Developers"
+    },
+    {
+      "slug": "creator",
+      "name": "Creators"
+    },
+    {
+      "slug": "business",
+      "name": "Business"
+    },
+    {
+      "slug": "researcher",
+      "name": "Researchers"
+    },
+    {
+      "slug": "everyone",
+      "name": "Everyone"
+    }
+  ],
+  "categories": [
+    {
+      "type": "project",
+      "slug": "models",
+      "name": "Models and model providers"
+    },
+    {
+      "type": "project",
+      "slug": "assistants",
+      "name": "Assistants and chat apps"
+    },
+    {
+      "type": "project",
+      "slug": "coding-agents",
+      "name": "Coding agents and dev tools"
+    },
+    {
+      "type": "project",
+      "slug": "agent-frameworks",
+      "name": "Agent frameworks and automation"
+    },
+    {
+      "type": "project",
+      "slug": "mcp",
+      "name": "MCP servers and integrations"
+    },
+    {
+      "type": "project",
+      "slug": "rag",
+      "name": "RAG, search and vector databases"
+    },
+    {
+      "type": "project",
+      "slug": "training",
+      "name": "Training, fine-tuning and datasets"
+    },
+    {
+      "type": "project",
+      "slug": "inference",
+      "name": "Inference, serving and local AI"
+    },
+    {
+      "type": "project",
+      "slug": "evals",
+      "name": "Evals, observability and security"
+    },
+    {
+      "type": "project",
+      "slug": "image-video",
+      "name": "Image, video and design"
+    },
+    {
+      "type": "project",
+      "slug": "voice-audio",
+      "name": "Voice, audio and music"
+    },
+    {
+      "type": "project",
+      "slug": "productivity",
+      "name": "Productivity, research and business"
+    },
+    {
+      "type": "skill",
+      "slug": "engineering",
+      "name": "Engineering"
+    },
+    {
+      "type": "skill",
+      "slug": "data",
+      "name": "Data and analysis"
+    },
+    {
+      "type": "skill",
+      "slug": "writing",
+      "name": "Writing and content"
+    },
+    {
+      "type": "skill",
+      "slug": "marketing",
+      "name": "Marketing and sales"
+    },
+    {
+      "type": "skill",
+      "slug": "design",
+      "name": "Design and media"
+    },
+    {
+      "type": "skill",
+      "slug": "documents",
+      "name": "Documents and office work"
+    },
+    {
+      "type": "skill",
+      "slug": "research",
+      "name": "Research and learning"
+    },
+    {
+      "type": "skill",
+      "slug": "security-ops",
+      "name": "Security and ops"
+    }
+  ],
+  "entries": [
+    {
+      "slug": "example-runner",
+      "type": "project",
+      "name": "Example Runner",
+      "category": "inference",
+      "url": "https://runner.example.com",
+      "repo": "https://github.com/example/runner",
+      "summary": "Runs open models on one machine behind an HTTP API.",
+      "audience": [
+        "developer",
+        "researcher"
+      ],
+      "license": "Apache-2.0",
+      "open_source": true,
+      "pricing": "free",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-20",
+      "reviewed_commit": "0a1b2c3d4e5f",
+      "affiliated": false
+    },
+    {
+      "slug": "example-reports",
+      "type": "skill",
+      "name": "Example Reports",
+      "category": "documents",
+      "url": "https://github.com/example/skills/tree/main/skills/reports",
+      "repo": "https://github.com/example/skills",
+      "path": "skills/reports",
+      "summary": "Turns a CSV file into a short written report.",
+      "audience": [
+        "everyone"
+      ],
+      "license": "unclear",
+      "license_note": "The repo has no license file and the README does not name one.",
+      "status": "listed",
+      "reviewed_at": "2026-12-25",
+      "last_commit": "2026-12-18",
+      "reviewed_commit": "9f8e7d6c5b4a",
+      "agents": [
+        "Claude Code",
+        "Codex"
+      ],
+      "install": "npx example-skills add reports",
+      "runs_scripts": true,
+      "affiliated": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+name: Mistral Inference
+category: models
+url: "https://github.com/mistralai/mistral-inference"
+repo: "https://github.com/mistralai/mistral-inference"
+summary: "Mistral AI's minimal code for running its open models. The license here covers the code, and each model has its own."
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-06-16"
+reviewed_commit: "9eaeb91c1745"
+affiliated: false

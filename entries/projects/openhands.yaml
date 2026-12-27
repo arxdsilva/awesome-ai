@@ -1,0 +1,14 @@
+name: OpenHands
+category: coding-agents
+url: "https://github.com/OpenHands/OpenHands"
+repo: "https://github.com/OpenHands/OpenHands"
+summary: A self-hosted control center for running coding agents locally, in containers or in the cloud.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "14d2b52a1266"
+affiliated: false

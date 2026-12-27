@@ -1,0 +1,14 @@
+name: Diffusers
+category: image-video
+url: "https://github.com/huggingface/diffusers"
+repo: "https://github.com/huggingface/diffusers"
+summary: "Hugging Face's Python library for running and training diffusion models."
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: "0fe91f0368fa"
+affiliated: false

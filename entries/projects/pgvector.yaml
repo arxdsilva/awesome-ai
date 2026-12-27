@@ -1,0 +1,14 @@
+name: pgvector
+category: rag
+url: "https://github.com/pgvector/pgvector"
+repo: "https://github.com/pgvector/pgvector"
+summary: A Postgres extension for vector similarity search, so embeddings live next to the rest of your data.
+audience: [developer]
+license: PostgreSQL
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "097668d9b15d"
+affiliated: false

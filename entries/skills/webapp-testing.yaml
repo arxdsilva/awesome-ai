@@ -1,0 +1,17 @@
+name: Web app testing
+category: engineering
+url: "https://github.com/anthropics/skills/tree/main/skills/webapp-testing"
+repo: "https://github.com/anthropics/skills"
+path: skills/webapp-testing
+summary: Tests local web apps with Playwright, including screenshots and browser logs.
+audience: [developer]
+license: Apache-2.0
+license_file: skills/webapp-testing/LICENSE.txt
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "719bc4d77075"
+agents: [Claude, Claude Code]
+install: npx skills add anthropics/skills --skill webapp-testing
+runs_scripts: true
+affiliated: false

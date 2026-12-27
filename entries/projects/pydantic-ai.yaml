@@ -1,0 +1,14 @@
+name: Pydantic AI
+category: agent-frameworks
+url: "https://github.com/pydantic/pydantic-ai"
+repo: "https://github.com/pydantic/pydantic-ai"
+summary: A typed Python SDK for agents that lets you switch model providers without rewriting the agent.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "5d719e8162b6"
+affiliated: false

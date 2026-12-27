@@ -1,0 +1,14 @@
+name: vLLM
+category: inference
+url: "https://github.com/vllm-project/vllm"
+repo: "https://github.com/vllm-project/vllm"
+summary: A library and server for serving language models to many users at once.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "0e94d321cae6"
+affiliated: false

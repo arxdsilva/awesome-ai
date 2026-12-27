@@ -1,0 +1,16 @@
+name: Postgres best practices
+category: engineering
+url: "https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices"
+repo: "https://github.com/supabase/agent-skills"
+path: skills/supabase-postgres-best-practices
+summary: "Supabase's rules for schema design, migrations and queries, for Postgres running anywhere."
+audience: [developer]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-10-02"
+reviewed_commit: c9be0e931b79
+agents: [Claude Code, GitHub Copilot, Cursor, Cline]
+install: npx skills add supabase/agent-skills --skill supabase-postgres-best-practices
+runs_scripts: false
+affiliated: false

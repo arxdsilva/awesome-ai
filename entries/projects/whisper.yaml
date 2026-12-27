@@ -1,0 +1,14 @@
+name: Whisper
+category: voice-audio
+url: "https://github.com/openai/whisper"
+repo: "https://github.com/openai/whisper"
+summary: "OpenAI's speech recognition model. It transcribes many languages, translates speech and identifies the language."
+audience: [developer, researcher]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-08-31"
+reviewed_commit: "86098128c0b4"
+affiliated: false

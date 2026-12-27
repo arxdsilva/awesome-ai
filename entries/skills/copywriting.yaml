@@ -1,0 +1,16 @@
+name: Copywriting
+category: marketing
+url: "https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting"
+repo: "https://github.com/coreyhaines31/marketingskills"
+path: skills/copywriting
+summary: Writes and rewrites copy for home, landing, pricing and feature pages.
+audience: [business, creator]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "52e78c716af7"
+agents: [Claude Code, Codex, Cursor, Windsurf]
+install: npx skills add coreyhaines31/marketingskills --skill copywriting
+runs_scripts: false
+affiliated: false

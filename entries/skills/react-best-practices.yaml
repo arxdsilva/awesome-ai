@@ -1,0 +1,17 @@
+name: React best practices
+category: engineering
+url: "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices"
+repo: "https://github.com/vercel-labs/agent-skills"
+path: skills/react-best-practices
+summary: "Vercel's performance guidelines for writing and reviewing React and Next.js code."
+audience: [developer]
+license: MIT
+license_note: Stated in the README; the repo has no license file.
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-11"
+reviewed_commit: "18e8440f8e9e"
+agents: [Claude Code, Codex, Cursor, OpenCode]
+install: npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices
+runs_scripts: false
+affiliated: false

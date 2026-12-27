@@ -1,0 +1,17 @@
+name: Web design guidelines
+category: design
+url: "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines"
+repo: "https://github.com/vercel-labs/agent-skills"
+path: skills/web-design-guidelines
+summary: "Checks interface code against Vercel's guidelines, including accessibility."
+audience: [developer, creator]
+license: MIT
+license_note: Stated in the README; the repo has no license file.
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-11"
+reviewed_commit: "18e8440f8e9e"
+agents: [Claude Code, Codex, Cursor, OpenCode]
+install: npx skills add vercel-labs/agent-skills --skill web-design-guidelines
+runs_scripts: false
+affiliated: false

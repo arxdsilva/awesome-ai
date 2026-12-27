@@ -1,0 +1,16 @@
+name: Humanizer
+category: writing
+url: "https://github.com/blader/humanizer/tree/main/skills/humanizer"
+repo: "https://github.com/blader/humanizer"
+path: skills/humanizer
+summary: Rewrites AI-sounding prose so it reads like the writer, without changing what it says.
+audience: [everyone]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-20"
+reviewed_commit: "772ddef05eac"
+agents: [Claude Code, Codex, Cursor, Claude]
+install: npx skills add blader/humanizer --skill humanizer
+runs_scripts: false
+affiliated: false

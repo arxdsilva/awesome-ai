@@ -1,0 +1,14 @@
+name: Aider
+category: coding-agents
+url: "https://github.com/Aider-AI/aider"
+repo: "https://github.com/Aider-AI/aider"
+summary: Pair programming with a language model in the terminal, on a new or existing codebase.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-05-22"
+reviewed_commit: "5dc9490bb35f"
+affiliated: false

@@ -1,0 +1,14 @@
+name: AnythingLLM
+category: assistants
+url: "https://github.com/Mintplex-Labs/anything-llm"
+repo: "https://github.com/Mintplex-Labs/anything-llm"
+summary: A desktop and self-hosted app for chatting with your documents and running agents.
+audience: [everyone]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-23"
+reviewed_commit: "14df84ade8d8"
+affiliated: false

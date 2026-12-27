@@ -1,0 +1,16 @@
+name: Paid ads
+category: marketing
+url: "https://github.com/coreyhaines31/marketingskills/tree/main/skills/ads"
+repo: "https://github.com/coreyhaines31/marketingskills"
+path: skills/ads
+summary: Plans and fixes paid campaigns on Google, Meta and LinkedIn.
+audience: [business]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "52e78c716af7"
+agents: [Claude Code, Codex, Cursor, Windsurf]
+install: npx skills add coreyhaines31/marketingskills --skill ads
+runs_scripts: false
+affiliated: false

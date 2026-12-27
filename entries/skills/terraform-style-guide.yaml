@@ -1,0 +1,16 @@
+name: Terraform style guide
+category: engineering
+url: "https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-style-guide"
+repo: "https://github.com/hashicorp/agent-skills"
+path: plugins/terraform/skills/terraform-style-guide
+summary: "Writes and reviews Terraform code using HashiCorp's own style conventions."
+audience: [developer]
+license: MPL-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-11-03"
+reviewed_commit: "5e30fa5c867b"
+agents: [Claude Code, GitHub Copilot, Cursor, OpenCode]
+install: npx skills add hashicorp/agent-skills --skill terraform-style-guide
+runs_scripts: false
+affiliated: false

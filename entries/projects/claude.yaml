@@ -1,0 +1,10 @@
+name: Claude
+category: assistants
+url: "https://claude.com"
+summary: "Anthropic's assistant for writing, analysis, code and files. There is a free plan and several paid ones."
+audience: [everyone]
+open_source: false
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+affiliated: false

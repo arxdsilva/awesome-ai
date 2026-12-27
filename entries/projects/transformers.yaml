@@ -1,0 +1,14 @@
+name: Transformers
+category: models
+url: "https://github.com/huggingface/transformers"
+repo: "https://github.com/huggingface/transformers"
+summary: "Hugging Face's Python library for loading, running and training models for text, images, audio and video."
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: f49b28caecaa
+affiliated: false

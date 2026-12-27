@@ -1,0 +1,14 @@
+name: Example Runner
+category: inference
+url: https://runner.example.com
+repo: https://github.com/example/runner
+summary: Runs open models on one machine behind an HTTP API.
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: 2026-12-25
+last_commit: 2026-12-20
+reviewed_commit: 0a1b2c3d4e5f
+affiliated: false

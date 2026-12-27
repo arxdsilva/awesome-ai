@@ -1,0 +1,15 @@
+name: Unsloth
+category: training
+url: "https://github.com/unslothai/unsloth"
+repo: "https://github.com/unslothai/unsloth"
+summary: Runs and trains models on your own machine, from a desktop app or from code.
+audience: [developer, researcher]
+license: Apache-2.0 AND AGPL-3.0
+license_note: The core package is Apache-2.0. The desktop app and Studio UI are AGPL-3.0.
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "88b84a4f458c"
+affiliated: false

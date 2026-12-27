@@ -1,0 +1,16 @@
+name: Example Reports
+category: documents
+url: https://github.com/example/skills/tree/main/skills/reports
+repo: https://github.com/example/skills
+path: skills/reports
+summary: Turns a CSV file into a short written report.
+audience: [everyone]
+license: unclear
+license_note: The repo has no license file and the README does not name one.
+status: listed
+reviewed_at: 2026-12-25
+last_commit: 2026-12-18
+reviewed_commit: 9f8e7d6c5b4a
+agents: [Claude Code, Codex]
+install: npx example-skills add reports
+runs_scripts: true

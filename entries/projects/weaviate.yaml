@@ -1,0 +1,15 @@
+name: Weaviate
+category: rag
+url: "https://github.com/weaviate/weaviate"
+repo: "https://github.com/weaviate/weaviate"
+summary: A vector database that combines similarity search with keyword filters. Some enterprise features have a separate license.
+audience: [developer]
+license: BSD-3-Clause
+license_note: The wl folder has an enterprise license.
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "734db69ad8ba"
+affiliated: false

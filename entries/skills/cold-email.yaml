@@ -1,0 +1,16 @@
+name: Cold email
+category: marketing
+url: "https://github.com/coreyhaines31/marketingskills/tree/main/skills/cold-email"
+repo: "https://github.com/coreyhaines31/marketingskills"
+path: skills/cold-email
+summary: Writes B2B outbound emails and follow-ups, and checks sending setup.
+audience: [business]
+license: MIT
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "52e78c716af7"
+agents: [Claude Code, Codex, Cursor, Windsurf]
+install: npx skills add coreyhaines31/marketingskills --skill cold-email
+runs_scripts: false
+affiliated: false

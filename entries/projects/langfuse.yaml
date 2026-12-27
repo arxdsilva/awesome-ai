@@ -1,0 +1,15 @@
+name: Langfuse
+category: evals
+url: "https://github.com/langfuse/langfuse"
+repo: "https://github.com/langfuse/langfuse"
+summary: Traces, evaluates and tracks the cost of AI apps, in the cloud or self-hosted. The enterprise folders have a separate license.
+audience: [developer, business]
+license: MIT
+license_note: The enterprise folders have their own license.
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: c2cd4f9fa094
+affiliated: false

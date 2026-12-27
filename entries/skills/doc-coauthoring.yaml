@@ -1,0 +1,17 @@
+name: Doc co-authoring
+category: writing
+url: "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring"
+repo: "https://github.com/anthropics/skills"
+path: skills/doc-coauthoring
+summary: Walks you through writing a proposal, spec or decision doc, then checks that it works for a new reader.
+audience: [business, developer]
+license: unclear
+license_note: The skill has no license file, and the repo says only that many of its skills are Apache-2.0.
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-22"
+reviewed_commit: "719bc4d77075"
+agents: [Claude, Claude Code]
+install: npx skills add anthropics/skills --skill doc-coauthoring
+runs_scripts: false
+affiliated: false

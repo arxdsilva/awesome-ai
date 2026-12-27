@@ -1,0 +1,15 @@
+name: Qwen3
+category: models
+url: "https://github.com/QwenLM/Qwen3"
+repo: "https://github.com/QwenLM/Qwen3"
+summary: "Alibaba's family of open-weight language models, with guides for running and fine-tuning them."
+audience: [developer, researcher]
+license: Apache-2.0
+license_note: Stated in the README; each model has its own license file.
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-01-09"
+reviewed_commit: "7a2f61ffc7a2"
+affiliated: false

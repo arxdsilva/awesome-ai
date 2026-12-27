@@ -1,0 +1,14 @@
+name: OpenAI Agents SDK
+category: agent-frameworks
+url: "https://github.com/openai/openai-agents-python"
+repo: "https://github.com/openai/openai-agents-python"
+summary: "A lightweight Python framework for multi-agent workflows with tools, guardrails and handoffs. It also works with other providers' models."
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: fa042d96fbb2
+affiliated: false

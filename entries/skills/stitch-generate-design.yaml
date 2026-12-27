@@ -1,0 +1,16 @@
+name: Stitch design
+category: design
+url: "https://github.com/google-labs-code/stitch-skills/tree/main/plugins/stitch-design/skills/generate-design"
+repo: "https://github.com/google-labs-code/stitch-skills"
+path: plugins/stitch-design/skills/generate-design
+summary: Generates and edits app screens with Google Stitch. It needs the Stitch MCP server. The command lets you pick from all 16 Stitch skills.
+audience: [developer, creator]
+license: Apache-2.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-21"
+reviewed_commit: "5f0a59a4b58f"
+agents: [Google Antigravity, Claude Code, Codex, Cursor, GitHub Copilot, OpenCode]
+install: npx skills add google-labs-code/stitch-skills
+runs_scripts: false
+affiliated: false

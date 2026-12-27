@@ -1,0 +1,14 @@
+name: ComfyUI
+category: image-video
+url: "https://github.com/Comfy-Org/ComfyUI"
+repo: "https://github.com/Comfy-Org/ComfyUI"
+summary: A node-based editor for generating images, video, 3D and audio with open models.
+audience: [creator, developer]
+license: GPL-3.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "42fcf290e59d"
+affiliated: false

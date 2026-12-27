@@ -1,0 +1,14 @@
+name: LlamaFactory
+category: training
+url: "https://github.com/hiyouga/LlamaFactory"
+repo: "https://github.com/hiyouga/LlamaFactory"
+summary: Fine-tunes more than 100 language models from a command line or a web page, without writing code.
+audience: [developer, researcher]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-11"
+reviewed_commit: "6f0ec85c4aca"
+affiliated: false

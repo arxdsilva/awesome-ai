@@ -1,0 +1,14 @@
+name: agent-office
+category: coding-agents
+url: "https://github.com/arxdsilva/agent-office"
+repo: "https://github.com/arxdsilva/agent-office"
+summary: A desktop app that keeps projects, sessions, memory and tasks in one encrypted local place for all your coding agents.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-10-18"
+reviewed_commit: dff8e89c1b29
+affiliated: true

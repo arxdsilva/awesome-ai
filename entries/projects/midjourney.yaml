@@ -1,0 +1,10 @@
+name: Midjourney
+category: image-video
+url: "https://www.midjourney.com"
+summary: An image generator sold by subscription. The website has no free trial.
+audience: [creator]
+open_source: false
+pricing: paid
+status: listed
+reviewed_at: "2026-12-25"
+affiliated: false

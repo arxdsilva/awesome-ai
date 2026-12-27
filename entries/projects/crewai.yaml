@@ -1,0 +1,14 @@
+name: CrewAI
+category: agent-frameworks
+url: "https://github.com/crewAIInc/crewAI"
+repo: "https://github.com/crewAIInc/crewAI"
+summary: A Python framework for teams of role-based agents and event-driven flows.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-24"
+reviewed_commit: d5bde8b3e464
+affiliated: false

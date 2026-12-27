@@ -1,0 +1,14 @@
+name: Milvus
+category: rag
+url: "https://github.com/milvus-io/milvus"
+repo: "https://github.com/milvus-io/milvus"
+summary: A distributed vector database written in Go and C++, built for large collections.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "08a91922b5b7"
+affiliated: false

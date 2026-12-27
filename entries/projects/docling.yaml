@@ -1,0 +1,14 @@
+name: Docling
+category: productivity
+url: "https://github.com/docling-project/docling"
+repo: "https://github.com/docling-project/docling"
+summary: Turns PDF, Office, HTML, image and audio files into structured data that AI tools can use.
+audience: [developer, researcher]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: "078f9e9f61ea"
+affiliated: false

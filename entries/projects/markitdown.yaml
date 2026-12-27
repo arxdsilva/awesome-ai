@@ -1,0 +1,14 @@
+name: MarkItDown
+category: productivity
+url: "https://github.com/microsoft/markitdown"
+repo: "https://github.com/microsoft/markitdown"
+summary: "Microsoft's Python tool for converting files to Markdown for language models."
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-14"
+reviewed_commit: "3ad018d01cdd"
+affiliated: false

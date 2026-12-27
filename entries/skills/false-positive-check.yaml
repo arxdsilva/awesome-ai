@@ -1,0 +1,16 @@
+name: False positive check
+category: security-ops
+url: "https://github.com/trailofbits/skills/tree/main/plugins/fp-check/skills/fp-check"
+repo: "https://github.com/trailofbits/skills"
+path: plugins/fp-check/skills/fp-check
+summary: Decides whether a suspected security bug is real, with evidence for each verdict.
+audience: [developer]
+license: CC-BY-SA-4.0
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-10"
+reviewed_commit: c8b882174a4a
+agents: [Claude Code, Codex]
+install: npx skills add trailofbits/skills --skill fp-check
+runs_scripts: false
+affiliated: false

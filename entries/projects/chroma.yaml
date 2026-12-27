@@ -1,0 +1,14 @@
+name: Chroma
+category: rag
+url: "https://github.com/chroma-core/chroma"
+repo: "https://github.com/chroma-core/chroma"
+summary: A search database for AI apps with a small API. It runs locally or as a hosted service.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-11-28"
+reviewed_commit: de23e66316ca
+affiliated: false

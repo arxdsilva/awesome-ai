@@ -1,0 +1,14 @@
+name: whisper.cpp
+category: voice-audio
+url: "https://github.com/ggml-org/whisper.cpp"
+repo: "https://github.com/ggml-org/whisper.cpp"
+summary: Whisper in plain C and C++ with no dependencies, tuned for Apple Silicon and other hardware.
+audience: [developer]
+license: MIT
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-11"
+reviewed_commit: c331e9ca30b5
+affiliated: false

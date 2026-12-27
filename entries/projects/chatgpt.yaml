@@ -1,0 +1,10 @@
+name: ChatGPT
+category: assistants
+url: "https://chatgpt.com"
+summary: "OpenAI's assistant for chat, search, images, files and voice. There is a free plan and several paid ones."
+audience: [everyone]
+open_source: false
+pricing: freemium
+status: listed
+reviewed_at: "2026-12-25"
+affiliated: false

@@ -1,0 +1,14 @@
+name: SGLang
+category: inference
+url: "https://github.com/sgl-project/sglang"
+repo: "https://github.com/sgl-project/sglang"
+summary: A serving framework for language, vision-language and diffusion models at large scale.
+audience: [developer]
+license: Apache-2.0
+open_source: true
+pricing: free
+status: listed
+reviewed_at: "2026-12-25"
+last_commit: "2026-12-25"
+reviewed_commit: eb5e1dfe32d4
+affiliated: false
